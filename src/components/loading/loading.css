@@ -1,0 +1,17 @@
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.loading-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.loading-text {
+    font-size: 20px;
+}

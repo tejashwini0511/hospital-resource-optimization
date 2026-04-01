@@ -1,0 +1,137 @@
+.welcome-loading {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 2rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #3498db;
+}
+
+.welcome-section-container {
+    display: flex;
+    width: 100%;
+    background: url('https://www.imageshine.in/uploads/gallery/White-background-with-blue-tech-hexagon.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.welcome-section {
+    /* display: flex; */
+    /* flex-direction: column; */
+    padding: 0 2rem 4rem 2rem;
+    /* height: 100%; */
+    overflow: auto;
+
+    width: 100%;
+}
+
+.info-buttons {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.info-button {
+    background-color: #7B61FF; /* Soft purple for info buttons */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.info-button:hover {
+    background-color: #5A45D8; /* Slightly darker purple on hover */
+    transform: scale(1.1);
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Ensures responsiveness on smaller screens */
+    width: 80%;
+    margin: 40px auto;
+    padding: 10px;
+    gap: 20px;
+}
+
+.custom-button {
+    background-color: #4A90E2; /* Soft blue for action buttons */
+    color: white;
+    padding: 25px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    margin: 10px;
+    flex: 1 0 22%; /* Ensures buttons resize to fit the row */
+    cursor: pointer;
+}
+
+.custom-button:hover {
+    background-color: #2C6DBA; /* Slightly darker blue on hover */
+    transform: translateY(-3px);
+    color: white;
+}
+
+/* test */
+
+.custom-button-test {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: #4A90E2;
+    color: white;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* margin: 10px; */
+    flex: 1 0 22%; /* Ensures buttons resize to fit the row */
+    cursor: pointer;
+}
+
+.custom-button-test:hover {
+    background-color: #2C6DBA; /* Slightly darker blue on hover */
+    transform: translateY(-3px);
+    color: white;
+}
+
+.user-icon-test {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.user-text-test {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.doctor-icon-test {
+    width: 100%;
+    height: 88%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.doctor-text-test {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 10px;
+}

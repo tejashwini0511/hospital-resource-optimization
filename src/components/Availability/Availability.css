@@ -1,0 +1,259 @@
+.doctors-section-container  {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  height: 100%;
+  overflow: hidden;
+}
+
+.title_and_search {
+  display: flex;  
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  /* position: sticky;
+  top: 0;
+  z-index: 100; */
+  background-color: white;
+  padding: 1rem;
+}
+
+.search-container  {
+  width: 30%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+} 
+
+.doctors-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #2c3e50;
+  gap: 10px;
+  /* margin-bottom: 2rem; */
+}
+
+.doctors-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 3rem;
+}
+
+.doctors-availability-container {
+  display: flex;
+  align-items: start;
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  padding: 2rem;
+  gap: 2rem;
+  overflow: scroll;
+}
+
+.doctors-availability-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: auto;
+  width: 100%;
+}
+
+.doctor-card {
+  display: flex;
+  flex-direction: column;
+  width: 19.9rem;
+  transition: transform 0.2s;
+}
+
+.doctor-card-content {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.doctor-card-content:hover {
+  box-shadow: 0 4px 6px rgba(92, 85, 85, 0.639);
+  transition: all 0.3s ease-in-out;
+  scale: 1.01;
+}
+
+.doctor-image {
+  width: 100%;
+  height: 200px;
+  object-fit: fill;
+}
+
+.doctor-info {
+  padding: 1.5rem;
+}
+
+.doctor-info h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-info h4 {
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+.experience {
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+  font-size: small;
+}
+
+.treatments-title  {
+  color: #5a5a5a;
+  margin-bottom: 0.5rem;
+  font-size: medium;
+}
+
+.treatments-detail  {
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+  font-size: small;
+}
+
+@media (max-width: 768px) {
+  .doctor-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.booking-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 0 0 5px 5px;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.booking-btn:hover {
+  background-color: #0056b3;
+}
+
+.availability {
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.confirm-btn, .cancel-btn {
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.confirm-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.confirm-btn:hover {
+  background-color: #45a049;
+}
+
+.cancel-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #da190b;
+}
+
+.doctors-availability-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.doctors-availability-not-found {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 1.3rem;
+  color: rgb(110, 106, 106);
+  text-align: center;
+}
+
+.popup-title {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  border-bottom: 1px solid #2c3e50;
+  padding-bottom: 1rem;
+}
+
+.popup-description {
+  color: #6c757d;
+  font-size: 1rem;
+  padding-top: 1rem;
+}
+
+.popup-description-name {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.popup-description-date {
+  color: #2c3e50;
+  font-weight: 600;
+}
